@@ -1,0 +1,31 @@
+#supplier-background{
+    background: var(--light_peach);
+}
+.section-title{
+    margin-bottom: 30px;
+}
+.supplier-info{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 70px;
+}
+
+.img-supplier img{
+    width: 100%;
+    border-radius: 10px;
+}
+.description h4{
+    margin-bottom: 10px;
+}
+
+.about-supplier{
+    margin-top: 40px;
+}
+
+.btn-info{
+    margin-top: 20px;
+}
+.all-about-supplier{
+    font-size: 1.2rem;
+    line-height: 30px;
+}

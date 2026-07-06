@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    
+</head>
+<body>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            margin: auto;
+            width: 100%;
+            height: 100vh;
+            padding: 10px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        body{
+            background: var(--light_peach);
+        }
+        h3{
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        form{
+            width: 40%;
+            border: 1px solid;
+        }
+        .input-group{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            padding: 20px;
+            margin-bottom: -20px;
+        }
+        input{
+            padding: 5px 15px;
+        }
+        span{
+            color: red;
+            font-style: italic;
+        }
+        label{
+            margin-top: -5px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        button{
+            margin: 20px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>LOGIN</h3>
+        <form action="#" id="myForm">
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="eg. name@gmail.com">
+                <span class="msg"></span>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+                <span class="msg"></span>
+            </div>
+            <div class="input-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" required>
+                <span class="msg"></span>
+            </div>           
+            <button>login</button>
+        </form>
+        <p>Don't have an account? <a href="sign_up.html">Register </a> </p>
+        <a href="./index.html"><p>Go back to home page</p></a>
+    </div>
+
+    <script src="./assets/login.js"></script>
+</body>
+</html>
